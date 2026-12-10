@@ -1,0 +1,10 @@
+# 爬虫运行依赖（锁定版本，保证四台机器行为一致）
+Scrapy==2.20.0
+scrapy-impersonate==1.11.0
+curl_cffi==0.17.1
+Twisted==26.10.0
+
+# 说明：
+# - scrapy-impersonate / curl_cffi 负责模拟 Chrome 的 TLS 指纹，缺失会直接触发大量验证码
+# - Scrapy 必须 >= 2.13（本爬虫使用 2.13+ 的 async start() 入口，老版本会静默爬 0 条）
+# - 如后续需要 Redis 分布式模式，再额外安装：scrapy-redis==0.9.1 redis==8.2.0

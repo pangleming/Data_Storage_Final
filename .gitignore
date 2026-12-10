@@ -1,0 +1,15 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行时产物（体积大，不进 git，跑完单独打包提交）
+data/
+jobs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
